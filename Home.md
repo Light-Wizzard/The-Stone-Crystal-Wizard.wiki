@@ -106,7 +106,6 @@ You need to build them around the equator, such that they balance the earth, so 
 You may have to build in the ocean.
 My plan for the movie is to build it in stages, build out the 100-mile square for a solid foundation, then from the center out, build it 6 tall, then 9, 12 and so, till you build out to 66 tall, and 100-miles wide.
 
-
 Depending on the land, 100 miles will have a curvature, that will allow more steps as you go out, as such, you have to build out a flat surface in steps, to make up for the curvature of the earth, or you remove a lot of earth to level it out, which is better, you want to be into rock, no dirt, that is a lot of earth to move.
 
 The steps have pods inside them, and the tunnels connecting them have trains, pipes for air, water, power, internet, and so on, that run in all directions, up, down, north, south, east, and west, making it easy to get around, each train is personal, so it can take any route to get to were it needs to go the fastest.
@@ -120,4 +119,9 @@ As the Author, I have chosen my characters and the timeline I will write about, 
 
 At the start of the dream 3 million years ago, we had a lot of hair, this was the Planet of the Apes, we are a lost species to time, known now as the Grey race, who lost all their hair, after 3 million years of living underground in the Hollow Earth, the one Admiral Byrd wrote about.
 
+​Bar/Abbas reset the Calendar to make the beginning of the End of Time in the Torah, ​and defeated the Roman Empire for their use of Money and Taxation, using the play on the word Yew, a type of Tree, one species known as Taxus, and Sheep that eat Taxus get Stupid, and people who follow a Shepard are called Sheeple because they took the Mark of the Beast known as a Sheep like Ewe.
+
+​Sir Isaac Newton figured out how to Calculate the End of Time, which would be ​25 December 2060 under the Julian Calendar, or 14 January 2061 under the Gregorian Calendar.
+
+The movie will show how the Pyramids millions of years ago are now very deep, some under the water, some underground under the ocean.
 
